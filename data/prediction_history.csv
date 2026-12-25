@@ -1,0 +1,1 @@
+timestamp,ticket_id,customer_name,text,predicted_category,confidence,priority,assigned_team,risk_score,sla,escalated
